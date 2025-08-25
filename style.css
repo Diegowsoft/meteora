@@ -1,0 +1,26 @@
+:root {
+    --roxo: #9353FF;
+    --hover-roxo: #7939e0ab;
+    --verde: #DAFF01;
+}
+
+.texto-menor {
+    font-size: calc(1rem - 3px);
+}
+
+.divs-facilidades {
+    width: 325px;
+}
+
+.roxo {
+    background-color: var(--roxo);
+}
+
+.verde {
+    color: var(--verde);
+}
+
+
+.roxo:hover {
+    background-color: var(--hover-roxo);  
+}
