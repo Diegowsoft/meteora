@@ -24,3 +24,11 @@
 .roxo:hover {
     background-color: var(--hover-roxo);  
 }
+
+@media(min-width: 768px) {
+
+    .div-novidades {
+        width: 696px;
+    }
+
+}
